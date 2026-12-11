@@ -9,6 +9,8 @@ class Usuario(models.Model): #tambioen llamada herencia de padres a hijo
     correo= models.EmailField(unique=True)
     telefono = models.CharField(max_length=10)
     direccion = models.CharField(max_length=100)
+    
+    estado=models.BooleanField(default=True) #campo booleanop
 
 
     def __str__(self): #selt (yo mismo) es el objeto que se esta creando y el metodo str es para mostrar el objeto en forma de cadena de texto

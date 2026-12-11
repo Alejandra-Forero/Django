@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lista de usuarios</title>
+</head>
+<body>
+    
+    <h1>lista de usuarios</h1>
+    <ul>
+        {% for usuario in usuarios_html %}
+            <li><a href="{% url 'detalle_usuario' usuario.documento %}">
+                {{ usuario.documento }} -
+                {{ usuario.nombre }} -
+                {{ usuario.apellido }} -
+                {{ usuario.correo_personal }} -
+                {{ usuario.telefono }} -
+                {{ usuario.direccion }} -
+                {{ usuario.estado }} -  
+
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
