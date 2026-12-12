@@ -12,5 +12,6 @@ class Aprendiz(Usuario): #herencia de la clase Usuario
     fecha_inicio = models.DateField()
     fecha_fin = models.DateField()
     
+    
     def __str__(self):
         return f"{self.nombre} {self.apellido} - {self.documento} - {self.ficha} - {self.programa}"

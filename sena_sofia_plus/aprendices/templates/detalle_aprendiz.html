@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>detalle de usuario</title>
+</head>
+<body>
+    <h1>detalle de usuario</h1>
+    <p>Nombre: {{ aprendiz.nombre }}</p>
+    <p>Apellido: {{ aprendiz.apellido }}</p>
+    <p>Correo personal: {{ aprendiz.correo_personal }}</p>
+    <p>Teléfono: {{ aprendiz.telefono }}</p>
+    <p>Dirección: {{ aprendiz.direccion }}</p>
+    <p>Estado: {{ aprendiz.estado }}</p>
+
+    <p><a href="{% url 'lista_aprendices' %}">Volver a la lista de aprendices</a></p>
+    
+</body>
+</html>
